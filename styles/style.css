@@ -1,0 +1,101 @@
+.bglayer {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background-repeat: repeat;
+}
+
+#layer-1 {
+    background-image: url('../images/bg/bg_parallax1_light.png');
+}
+
+#layer-2 {
+    background-image: url('../images/bg/bg_parallax2_light.png');
+}
+
+#title-div {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    font-size: 80px;
+    font-weight: bold;
+    color: #000000;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    margin-right: 5px;
+    text-shadow: -2px -2px 0 #ffffff, 2px -2px 0 #ffffff, -2px 2px 0 #ffffff, 2px 2px 0 #ffffff;
+}
+
+p {
+    position: relative;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000000;
+    font-size: 40px;
+    text-shadow: -1px -1px 0 #ffffff, 1px -1px 0 #ffffff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+li {
+    position: relative;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000000;
+    font-size: 30px;
+    text-shadow: -1px -1px 0 #ffffff, 1px -1px 0 #ffffff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff;
+    
+    display: list-item; 
+    text-align: center;
+    list-style-position: inside;
+}
+
+#snetwrks, #redir {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.btn_class {
+    position: relative;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 300px;
+    font-size: 30px;
+    padding: 8px 0 8px 0;
+    margin: 8px 0 8px 0;
+    
+    background-color: #00000079;
+    background-repeat: no-repeat;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+    outline: none;
+    color: #ffffff;
+    backdrop-filter: blur(2px);
+}
+
+.outline-text-thick {
+  text-shadow: 
+    -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000,
+    0px -2px 0 #000, 0px  2px 0 #000, -2px 0px 0 #000, 2px 0px 0 #000;
+}
+
+.bold { font-weight: bolder; } 
+.blackbg {
+    position: relative;
+    background-color: #00000085;
+    backdrop-filter: blur(2px);
+}
+.text-info {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    text-shadow: -1px -1px 0 #21232b, 1px -1px 0 #21232b, -1px 1px 0 #21232b, 1px 1px 0 #21232b;
+}
+
+.hightlight { color: #ffc400; 
+    text-shadow: -1px -1px 0 #1f1009, 1px -1px 0 #1f1009, -1px 1px 0 #1f1009, 1px 1px 0 #1f1009;}

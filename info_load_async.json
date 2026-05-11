@@ -1,0 +1,28 @@
+{
+    "main.information": {
+        "cur.knowledge": ["HTML / CSS", "JS / JQuery", "C++", "MSSql, C#, WPF"],
+		"social" : [
+			["Discord", "@xxelectropeaxx", ["#3000ff", "#7a5bff"]],
+			["Telegram", "@ElectroPea", ["#009aff", "#6fc6ff"]] ,
+			["Youtube", "@electropea8341", ["#c61616", "#ff2222"]],
+			["Github", "@Electro 3.14", ["#342c45", "#53476f"]],
+			["itch.io", "\"electr0pea.itch.io\"", ["#fc037f", "#d4003c"]],
+			["Gamejolt", "@electr00pea", ["#009905", "#00ff08"]]
+		]
+    },
+	"main.portfolio": {
+		"drawings" : [
+			"applezum123",
+			"vlada_dr",
+			"didiblud_office",
+			"PVZ_POGOPARTY2_UNFINISHED_04",
+			"OC",
+			"dude",
+			"nie",
+			"logo1234567890-",
+			"WAR_fanmade",
+			"WAR_froggy"
+		],
+		"formats": ["png","gif"]
+	}
+}
